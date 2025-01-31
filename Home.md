@@ -41,7 +41,7 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 **Rock Paper Scissors Game:** Start Rock_Paper_Scissors_Game.py and play against the computer by choosing rock, paper, or scissors.
 
 
-### :notebook: Pre-Requisites
+### :notebook: Development
 List all the pre-requisites the system needs to develop this project.
 - A tool
 - B tool
