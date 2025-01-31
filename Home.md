@@ -4,7 +4,7 @@
 # Versatile Python projects showcasing skills from simple BMI calculations to advanced Instagram bots.
 
 
-##  Index
+##  :zap: Index
 
 - [About](#beginner-about)
 - [Usage](#zap-usage)
