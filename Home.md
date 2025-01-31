@@ -1,7 +1,8 @@
 # Introduction
 ![](https://static.wixstatic.com/media/52c713_c1a17196256c4da592fc50f1158ae012~mv2.jpg/v1/crop/x_0,y_32,w_1910,h_939/fill/w_940,h_462,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/renata_de_almeida_edited_edited.jpg)
-- Write a short introduction to the project.
-- If you are using badges, add them here.
+
+Versatile Python projects showcasing skills from simple BMI calculations to advanced Instagram bots.
+
 
 ## :ledger: Index
 
