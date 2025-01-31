@@ -30,7 +30,7 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 
 ### Each project is designed to highlight different programming concepts and tools, from GUI development with Tkinter to web scraping with Selenium.
 
-## :zap: Usage
+##  Usage
 
 **BMI Calculator**: Run the BMI_calculator.py file. Enter your height and weight in the GUI to receive your BMI.
 
