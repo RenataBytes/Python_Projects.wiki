@@ -42,8 +42,14 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 
 
 ### :notebook: Development
-List all the pre-requisites the system needs to develop this project.
-- A tool
-- B tool
+To develop and run these projects, ensure you have the following installed:
+
+➡️Python 3.x
+➡️Tkinter for GUI-based projects (BMI_calculator.py, Pythonic_Alarm_with_Tkinter.py, Rock_Paper_Scissors_Game.py)
+➡️Selenium for the Instagram bot (Instagram_Stalker_Bot_Download_Images_from_Any_Tag.py)
+➡️Git for version control
+➡️Visual Studio Code (VSCode) as the recommended IDE
+➡️Appropriate web drivers for Selenium (e.g., ChromeDriver for Chrome)
+➡️Jupyter Notebook for testing and prototyping Python code
 
 
