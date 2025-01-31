@@ -14,7 +14,7 @@
   
 
 
-##:zap:About
+## :zap: About
 
 This GitHub repository demonstrates a range of Python projects varying in complexity and utility. 
 
@@ -30,7 +30,7 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 
 ### Each project is designed to highlight different programming concepts and tools, from GUI development with Tkinter to web scraping with Selenium.
 
-##  Usage
+## :zap: Usage
 
 **BMI Calculator**: Run the BMI_calculator.py file. Enter your height and weight in the GUI to receive your BMI.
 
@@ -41,7 +41,7 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 **Rock Paper Scissors Game:** Start Rock_Paper_Scissors_Game.py and play against the computer by choosing rock, paper, or scissors.
 
 
-###  Development
+### :zap: Development
 To develop and run these projects, ensure you have the following installed:
 
 ➡️Python 3.x
