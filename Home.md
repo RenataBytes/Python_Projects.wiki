@@ -8,7 +8,7 @@
 
 - [About](#beginner-about)
 - [Usage](#zap-usage)
-  - [Installation](#electric_plug-installation)
+  
   - [Commands](#package-commands)
 - [Development](#wrench-development)
   - [Pre-Requisites](#notebook-pre-requisites)
