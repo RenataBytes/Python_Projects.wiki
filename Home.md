@@ -14,7 +14,7 @@
   
 
 
-##  :beginner: About
+##   About
 
 This GitHub repository demonstrates a range of Python projects varying in complexity and utility. 
 
