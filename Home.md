@@ -35,7 +35,14 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 ### Each project is designed to highlight different programming concepts and tools, from GUI development with Tkinter to web scraping with Selenium.
 
 ## :zap: Usage
-Write about how to use this project.
+
+BMI Calculator: Run the BMI_calculator.py file. Enter your height and weight in the GUI to receive your BMI.
+
+Instagram Stalker Bot: Execute Instagram_Stalker_Bot_Download_Images_from_Any_Tag.py and specify the tag to download images.
+
+Pythonic Alarm: Launch Pythonic_Alarm_with_Tkinter.py, set the desired time in the GUI, and wait for the alarm.
+
+Rock Paper Scissors Game: Start Rock_Paper_Scissors_Game.py and play against the computer by choosing rock, paper, or scissors.
 
 ###  :electric_plug: Installation
 - Steps on how to install this project, to use it.
