@@ -41,7 +41,7 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 **Rock Paper Scissors Game:** Start Rock_Paper_Scissors_Game.py and play against the computer by choosing rock, paper, or scissors.
 
 
-### :notebook: Development
+###  Development
 To develop and run these projects, ensure you have the following installed:
 
 ➡️Python 3.x
