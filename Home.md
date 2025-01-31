@@ -32,7 +32,7 @@ This GitHub repository demonstrates a range of Python projects varying in comple
 
 **Rock Paper Scissors Game: A fun, interactive game developed with Tkinter, showcasing basic AI implementation.**
 
-### ## Each project is designed to highlight different programming concepts and tools, from GUI development with Tkinter to web scraping with Selenium.
+### Each project is designed to highlight different programming concepts and tools, from GUI development with Tkinter to web scraping with Selenium.
 
 ## :zap: Usage
 Write about how to use this project.
